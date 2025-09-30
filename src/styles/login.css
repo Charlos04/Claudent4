@@ -1,0 +1,65 @@
+/* ===== Login — CSS centrado ===== */
+:root{
+  --slate-50:#f8fafc; --slate-100:#f1f5f9; --slate-200:#e2e8f0; --slate-300:#cbd5e1; --slate-400:#94a3b8;
+  --slate-500:#64748b; --slate-600:#475569; --slate-800:#1e293b;
+  --cyan-400:#22d3ee; --cyan-500:#06b6d4; --cyan-600:#0891b2;
+  --emerald-500:#10b981;
+  --radius:12px; --shadow:0 1px 2px rgba(0,0,0,.06);
+  --ring:0 0 0 2px #67e8f9;
+}
+
+*{box-sizing:border-box}
+html,body{margin:0; height:100%}
+body{
+  font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;
+  color:var(--slate-800);
+  background:linear-gradient(180deg,#ffffff, var(--slate-50));
+  display:flex; flex-direction:column; justify-content:center; align-items:center;
+}
+
+.auth-center{
+  width:100%; max-width:420px; padding:1rem;
+}
+
+.auth-card{
+  background:#fff; border:1px solid var(--slate-200); border-radius:1rem;
+  box-shadow:var(--shadow);
+  padding:1.5rem 1.25rem 1.25rem;
+}
+
+.auth-header{display:flex; align-items:center; gap:.75rem; justify-content:center}
+.logo-badge{
+  height:40px; width:40px; border-radius:12px;
+  background:linear-gradient(135deg,var(--cyan-400),var(--emerald-500));
+  display:grid; place-content:center; color:#fff; font-weight:800; box-shadow:var(--shadow)
+}
+.brand-title{margin:0; font-weight:700; text-align:center}
+.brand-sub{margin:0; font-size:.8rem; color:var(--slate-500); text-align:center}
+
+.auth-title{margin:1rem 0 .25rem 0; font-size:1.35rem; text-align:center}
+.auth-hint{margin:0 0 1rem 0; color:var(--slate-600); font-size:.9rem; text-align:center}
+
+/* Form */
+.auth-form{display:flex; flex-direction:column; gap:.9rem}
+.field{display:flex; flex-direction:column}
+.field label{font-size:.9rem; color:var(--slate-600); margin-bottom:.35rem}
+.field input{
+  border:1px solid var(--slate-200); border-radius:.75rem; padding:.7rem 1rem;
+  outline:none; background:#fff;
+}
+.field input:focus{border-color:var(--cyan-400); box-shadow:var(--ring)}
+
+.row{display:flex; align-items:center; justify-content:space-between; gap:.75rem}
+.check{display:inline-flex; align-items:center; gap:.5rem; color:var(--slate-600); font-size:.9rem}
+
+.actions{display:flex; flex-direction:column; margin-top:.75rem}
+.btn{
+  display:inline-block; padding:.75rem 1rem; border-radius:.9rem; font-size:.95rem;
+  border:1px solid transparent; transition:.15s; text-align:center;
+}
+.btn.primary{background:var(--cyan-500); color:#fff}
+.btn.primary:hover{background:var(--cyan-600)}
+.link{color:var(--cyan-600); text-decoration:underline; text-underline-offset:3px}
+.link:hover{text-decoration:none}
+
+.footer{margin-top:1.5rem; font-size:.8rem; color:var(--slate-500); text-align:center}

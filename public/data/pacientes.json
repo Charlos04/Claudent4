@@ -1,0 +1,5 @@
+[
+  { "id": 1001, "nombre": "Paciente Ejemplo", "telefono": "981-000-0001", "estado": "Activo" },
+  { "id": 1002, "nombre": "Carlos Pérez",      "telefono": "981-000-0002", "estado": "Inactivo" },
+  { "id": 1003, "nombre": "Ana Gómez",         "telefono": "981-000-0003", "estado": "Activo" }
+]
